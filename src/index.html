@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Kick Monitor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="left-placeholder"></div>
+  <div id="control-panel">
+    <h1>AI Control Panel</h1>
+    
+    <div class="control-group">
+      <input type="text" id="url-input" placeholder="https://kick.com/username">
+      <button id="load-btn">Load Stream</button>
+    </div>
+
+    <div class="control-group">
+      <input type="text" id="username-input" placeholder="Your Username (e.g. garyukan)">
+    </div>
+
+    <div class="control-group">
+      <input type="text" id="language-input" placeholder="Language / Dialect (e.g. English, Pirate)">
+    </div>
+
+    <div class="control-group">
+      <button id="monitor-btn" class="start">Start Monitoring</button>
+    </div>
+
+    <div class="ai-suggestion-panel">
+      <h2>AI Suggestion</h2>
+      <div id="ai-suggestion-text">Waiting for chat data...</div>
+    </div>
+
+    <div class="logs-container">
+      <h2>Chat Logs</h2>
+      <div id="logs"></div>
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
